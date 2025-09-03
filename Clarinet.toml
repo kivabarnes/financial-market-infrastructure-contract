@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.collateral-management-and-margining]
+path = 'contracts/collateral-management-and-margining.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.trade-settlement-and-clearing-optimization]
 path = 'contracts/trade-settlement-and-clearing-optimization.clar'
 clarity_version = 2
